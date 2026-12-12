@@ -1,0 +1,65 @@
+step 1/2 reading recent logs of the shared vault
+  page 1: 50 logs
+  page 2: 100 logs
+  page 3: 150 logs
+  page 4: 200 logs
+step 2/2 grouping by transaction
+  block 28135250  0x35979c3dbf792b7b1fb9e0af0e0a2437976607a8224cb66cdd78595ea484a121  EncryptedNote, Commitment
+  block 28083617  0x9d18afd5bda48ef60eac7b451b41f58d13f688df0bac2443ebbc57ec97f5c11f  PaidOut, PartialWithdrawal, Commitment, Nullifier, Nullifier
+  block 28050365  0x950c2b861ef47ac9386393d03d6df7d7b1c8e690bf9c6e9cd9ca918da78ba725  FeePaidOut, EncryptedNote, Commitment, Nullifier, Commitment, Commitment, Commitment, Commitment, Nullifier, Nullifier, CoinUnlocked
+  block 28050350  0xb1bddd10eb636cd4611833494212a6bada188bb805e50b190c6516ad5e86cf4f  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 28049892  0x4b858d665a7758464f9c98ec3f6898041554a36056d0aeaea34d7af5d3a15a88  EncryptedNote, Commitment
+  block 28049482  0xc7c9e681544cc5e843db5d0c298c2dc7e9865f2f8c0733066423b7a003e2b89f  FeePaidOut, EncryptedNote, Commitment, Nullifier, CoinLocked
+  block 28048259  0x2896f97e7285f9cadaa3e94b1939834f7f947f9686b624761b00c7b6bc8e9f0a  PaidOut, PartialWithdrawal, Commitment, Nullifier
+  block 28047921  0xd883523798e192762996931f9170f40fb0104babbc5393705271de71f101b237  PaidOut, PartialWithdrawal, Commitment, Nullifier
+  block 28047602  0x4121492a9a79796fda27cd45eb0cf34578bde84ded74b949295c4457e73fdcf3  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 28047415  0xb674c0a65b7bfff427801102f89a3da5001779fbac8b454082e6824c54f0ee4d  EncryptedNote, Commitment
+  block 28047207  0xd560b4959a451c02bf5158ad06d09d72d0dcd07bff60dfd547839878997a0a69  FeePaidOut, EncryptedNote, Commitment, Nullifier, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 28046416  0x97254a6e73b3f3ee0566655fd42fc5af9b2481d3651ebf4a8ecb3c1764211163  EncryptedNote, Commitment
+  block 28044726  0xd9ee748a641c3ce7db66e8d2054a05e412cee8de8bd121cb48c07494fca7ac69  EncryptedNote, Commitment
+  block 28044301  0x66ee46d3047ca8605b025442b52b2a0d5299b8e10e99f1ce5d57cee2b6132cd5  EncryptedNote, Commitment
+  block 27980792  0xb58d470f2f0b4dd66d58c2d36e1fdacac7621a63c6d8ec534a58a9a4fe216af2  EncryptedNote, Commitment
+  block 27974476  0x3a69c3d997b252c86d7fe1e957107731f75a5d82a60cb7aacc64cf48e150ec91  EncryptedNote, Commitment
+  block 27974421  0x88ecfe8773a35ed4705f7553a820258bfe320bad4f9485d5aa8ce05af6e812be  PaidOut, PartialWithdrawal, Commitment, Nullifier
+  block 27970773  0xa7770e60ae3d48078caeb6fe349666c7923b7ac4523ae1e92f8d8b37b0f9ee22  EncryptedNote, Commitment
+  block 27898353  0x769256c585b4e2997a87f6b8e4b0c94ee86ef4271562e2844b74fa7258692c63  EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27892629  0x48d891e34228cf0e705aa56e3bc09e45fa1362457ab024274643ebfff1f5a792  EncryptedNote, Commitment
+  block 27862805  0x7094a19f68bf59bd910aceb58d2d47c327cd788b61f5f169e16844f2cb55be21  EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27859884  0x7e4cacce14d02134eda32066ba65f7e45f30dcd599601d72af22949dd1f88d7e  CoinLocked
+  block 27859690  0x8e21f7fda47bc8a2148fcd5cedc033e7f9e50d69e447250672ceb92f79c40081  EncryptedNote, Commitment
+  block 27854909  0x9e82ef634985b5f14e7639ff7e70437a2db35bbd64e373c911be24393dfea5bd  EncryptedNote, Commitment
+  block 27750203  0x1bb37430a79a0b4ada38cb82639394bd4895b915c500fbe379dc6e9d591e4558  FeePaidOut, EncryptedNote, Commitment, Nullifier, EncryptedNote, Commitment
+  block 27749709  0x5e68370b0a291b9f8cd007262de0b93186d5ad17e6081b6f64b5ec82dfe02bb9  EncryptedNote, Commitment
+  block 27720861  0x284f00834479545c33888f41f09a94f01ef5c8cd245bf026c2096a3dff62fdd4  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27720836  0x635b5d0ac263beb1506cf53c72151f8c6abc027307fb141341ed85e218d5684b  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27720809  0xec656c9cc7b79d8e490afec1986f8656bc1a19c2925c552d4f5289ebb0457021  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27720779  0x667eb16120982df44f1671802061134dd43f3ceaa395e0de8953879d0620d249  FeePaidOut, EncryptedNote, Commitment, Nullifier
+  block 27720736  0x385f72b56ce664ecb14ddf71d9cea832431084d826c50dced9693c63e2857ce6  EncryptedNote, Commitment
+  block 27720346  0x9bb1a8ebfc84ce54bae9996fd78a7695aabc53c87c00ad00f4f2353ef42eab60  EncryptedNote, Commitment
+  block 27690394  0x9255e03b6f25f83f96e60f56a5d4d43ee46a479d80c3bab1deb9b6c590e48b18  CoinLocked
+  block 27690327  0x4022cb59e291eee83cc8cb4ee793e83f1c69cbe9b010bdfc5ede5da74a9668aa  EncryptedNote, Commitment
+  block 27688349  0xcd5f2547e60c77926885b1ae6445fcd894f2165228dc72f79b555e48a6b75432  CoinLocked
+  block 27682557  0xa3749b57728ae82e3791c4096359d262a76aa5eb577430e5ef6b0d022b2c4cc9  EncryptedNote, Commitment
+  block 27672885  0xbf045cd22cfce2a8ed06bee91638630c0ae2aa241112facc941b454627df53f4  PaidOut, PartialWithdrawal, Commitment, Nullifier
+  block 27672742  0x4a7fb6ed537bcd6a6b729ff22e968227201bc4cfbda94bc3d161a7feebd2f509  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27672676  0x5e6fe10fc44c7aed9b7654e34a1419b94fb7928e06a6c73650c937d3d862b3f9  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27672557  0x2b21f40097fd9a7a3a7b08f2b8b0479e7ab0d8859494ceb305ee30bbb8cd526c  FeePaidOut, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27672454  0x4d0536c55a8469ad0ef472a74345f298187d9e7c5710df75d04b1080e9220d27  FeePaidOut, EncryptedNote, Commitment, Nullifier
+  block 27669455  0x05008a48ec51b4ca3af1d09bdfb80f92f488ee5055137551dadfe4253b02e38f  EncryptedNote, Commitment
+  block 27637265  0x46e0514f5a14fbd003de20f063092daedca91e62ee7ba756a27addd5156554e1  EncryptedNote, Commitment
+  block 27600406  0x67c983b57aa3860f81f4bab7b119c9c621e26cdb129740ad2b79e17ae400095a  CoinLocked
+  block 27513088  0x57add374612a85070b2aab3191109bf91634c008c1e8568da28b16ed03f21ace  FeePaidOut, EncryptedNote, Commitment, Nullifier, PaidOut, PartialWithdrawal, Commitment, Nullifier
+  block 27512998  0x547638fce4fb5399d471a3fde9a03ca97710395fc40f2393639e983fb1f112fe  FeePaidOut, EncryptedNote, Commitment, Nullifier, EncryptedNote, EncryptedNote, Commitment, Commitment, Nullifier
+  block 27512904  0xfc53ab83bdb1c219c1d0c949deca4da51000e9d3c0e2ed13e4eb168a32c9cf53  EncryptedNote, Commitment
+  block 27512758  0x27b2d1235658d2ca0650c359a913cfa6403bab84cdb2363174c5b426b348db3d  EncryptedNote, Commitment
+  block 27506283  0x0f1361d4e5b1cd63233285b4f9f790ea6c57bc5a920d6fd399c0a321e035d48c  EncryptedNote, Commitment
+  block 27505134  0xd9ff092bb47fe7751e5b4b781e78f87d0af3e788d039cf84270777f3d51500ed  EncryptedNote, Commitment
+  block 27503394  0x4cce30f72aaf349bfc50ac5bbaeaba488863db46befb7fda1dbe557f25961c43  CoinLocked
+  block 27502755  0x48957b140994b829adda3f572a6e12800a3c54234f57f97190249bbc51070fe9  EncryptedNote, Commitment
+  block 27496462  0x5319d55cf749147f4b6f7a66beca28e05e959b16b652e02eb371b2051f1a7466  CoinLocked
+  block 27496311  0x6dab9ee260bfdbeac7d116d2d7c3d6fd37bef74de99412adfa42c72477e112f7  EncryptedNote, Commitment
+  block 27495361  0xfefdd194fa252bf078b2b2d46558ef4a8288d0bf72bcbfe8e08ba2eae1bdeb8a  Commitment, Nullifier, CoinUnlocked
+  block 27495307  0x5a976de26998fa6b15f8eefa23d4573d520f5a519cda954d23968fa39bee8471  Commitment, Nullifier, CoinUnlocked
+  block 27495197  0xdde46140d2fc35637b26afde327b9d7f1a62388155a1d4e2c1042fa3b68a2b6f  CoinLocked
+  block 27495189  0x5eebcf153b57386f49248956603d3a44ecaa4b2eb5d8b86071f5943993651ab1  EncryptedNote, Commitment
+done

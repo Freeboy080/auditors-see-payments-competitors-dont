@@ -1,0 +1,122 @@
+[1/2] 0xc3c6336636a3b2de715d05cef4a1ba9a615f70d61b9b29e882024c778aee8f52
+  block 28134768  time 2026-12-12T08:40:08.000000Z  status ok
+  method forward  value 0
+  from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8
+  to   0x57029f958917C80Db8cce0ab02d380fE9778B6c3
+  fee  104116368000000000
+  decoded call: forward(bytes forwarderCall, (uint256,uint256) price, bytes priceSignature)
+    forwarderCall (bytes) = 0xe20763200000...000000 (6666 chars)
+    price ((uint256,uint256)) = ["107669283030...4776"] (39 chars)
+    priceSignature (bytes) = 0xbf90865d7940...a9281b (132 chars)
+  logs: 10
+    PriceUsed at 0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A
+      signer = 0x0B5d2D03449D...2Fcb0A (42 chars)
+      rate = 1000000000000000000000
+      signedRate = 1076692830302443016031
+      timestamp = 1797064776
+    Approval at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      owner = 0xb1a36312d5e4...24CeE6 (42 chars)
+      spender = 0xEb3AA5e1E20E...D68046 (42 chars)
+      value = 160080000000000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      to = 0xEb3AA5e1E20E...D68046 (42 chars)
+      value = 160080000000000000000
+    UserRegistered at 0xA473291FFb33e2276F364fAE169f03c4406719e9
+      user = 0xb1a36312d5e4...24CeE6 (42 chars)
+      pkSpend = 31173675882788...622287 (76 chars)
+      pkView = 0xa1b393a370c2...d1e722 (2370 chars)
+      mlKemAuditCt = 0x85d4bb24f950...ecacad (2178 chars)
+      aesAuditCt = 0x512a0ac910d1...0e25e1 (186 chars)
+    UsernameSet at 0xA473291FFb33e2276F364fAE169f03c4406719e9
+      user = 0xb1a36312d5e4...24CeE6 (42 chars)
+      username = freeboy-a
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0xa5f0C684EB49...DA0Ac8 (42 chars)
+      value = 101836416000000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0x71AF09966CBE...548B95 (42 chars)
+      value = 15275462400000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0xb1a36312d5e4...24CeE6 (42 chars)
+      value = 42968121600000000000
+    Relayed at 0xEb3AA5e1E20E29c73148909D8582A41A32D68046
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      to = 0xA473291FFb33...6719e9 (42 chars)
+      nonce = 0
+      relayer = 0x57029f958917...78B6c3 (42 chars)
+      fee = 117111878400000000000
+    FeesPaid at 0xEb3AA5e1E20E29c73148909D8582A41A32D68046
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      relayerFee = 101836416000000000000
+      treasuryFee = 15275462400000000000
+      token = 0x000000000000...000000 (42 chars)
+      tokenFee = 0
+[2/2] 0x35979c3dbf792b7b1fb9e0af0e0a2437976607a8224cb66cdd78595ea484a121
+  block 28135250  time 2026-12-12T08:44:32.000000Z  status ok
+  method forward  value 0
+  from 0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8
+  to   0x57029f958917C80Db8cce0ab02d380fE9778B6c3
+  fee  46529184000000000
+  decoded call: forward(bytes forwarderCall, (uint256,uint256) price, bytes priceSignature)
+    forwarderCall (bytes) = 0xe20763200000...000000 (4682 chars)
+    price ((uint256,uint256)) = ["107669283030...5065"] (39 chars)
+    priceSignature (bytes) = 0x8ae515c993ed...b3a31c (132 chars)
+  logs: 12
+    PriceUsed at 0x6769A5A6f405861f4493ec8dFfedd13ad1a56f3A
+      signer = 0x0B5d2D03449D...2Fcb0A (42 chars)
+      rate = 1000000000000000000000
+      signedRate = 1076692830302443016031
+      timestamp = 1797065065
+    Approval at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      owner = 0xb1a36312d5e4...24CeE6 (42 chars)
+      spender = 0xEb3AA5e1E20E...D68046 (42 chars)
+      value = 82800000000000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      to = 0xEb3AA5e1E20E...D68046 (42 chars)
+      value = 82800000000000000000
+    Approval at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      owner = 0xb1a36312d5e4...24CeE6 (42 chars)
+      spender = 0x9C5Ad5e5Ea5b...bF06c2 (42 chars)
+      value = 575022000000000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      to = 0x9C5Ad5e5Ea5b...bF06c2 (42 chars)
+      value = 575022000000000000000
+    Commitment at 0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2
+      vaultId = 2
+      commitment = 45496943297410...790072 (76 chars)
+    EncryptedNote at 0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2
+      vaultId = 2
+      commitment = 45496943297410...790072 (76 chars)
+      ciphertextI = 0x82dddf8f6df5...6a45dd (2178 chars)
+      ciphertextII = 0x51a3276f1753...2f3d0e (218 chars)
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0xa5f0C684EB49...DA0Ac8 (42 chars)
+      value = 46806432000000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0x71AF09966CBE...548B95 (42 chars)
+      value = 7020964800000000000
+    Transfer at 0x07e17E17e17E17e17e17e17E17E17E17E17e17EA
+      from = 0xEb3AA5e1E20E...D68046 (42 chars)
+      to = 0xb1a36312d5e4...24CeE6 (42 chars)
+      value = 28972603200000000000
+    Relayed at 0xEb3AA5e1E20E29c73148909D8582A41A32D68046
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      to = 0x9C5Ad5e5Ea5b...bF06c2 (42 chars)
+      nonce = 1
+      relayer = 0x57029f958917...78B6c3 (42 chars)
+      fee = 53827396800000000000
+    FeesPaid at 0xEb3AA5e1E20E29c73148909D8582A41A32D68046
+      from = 0xb1a36312d5e4...24CeE6 (42 chars)
+      relayerFee = 46806432000000000000
+      treasuryFee = 7020964800000000000
+      token = 0x07e17E17e17E...7e17EA (42 chars)
+      tokenFee = 0
+done

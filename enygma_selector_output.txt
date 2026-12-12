@@ -1,0 +1,21 @@
+step 1/2 loading function lists of the Enygma contracts
+  abi 0x57029f95... EnygmaRelay: 11 functions
+  abi 0xA473291F... UserRegistryProxy: 0 functions
+  impl of 0xA47329 0x2b42b07D... UserRegistry: 37 functions
+  abi 0x9C5Ad5e5... SharedVaultProxy: 0 functions
+  impl of 0x9C5Ad5 0x937471B6... SharedVault: 78 functions
+  abi 0xEb3AA5e1... RlsGasForwarder: 20 functions
+  abi 0x2F91e71e... PublicSender: 4 functions
+step 2/2 naming the call inside each transaction
+[1/5] block 28050350 relay 0xb1bddd10eb...
+  call to 0x9C5Ad5e5... selector 0xaacd552c: transferV2 @ 0x937471
+[2/5] block 27672454 relay 0x4d0536c55a...
+  call to 0xEb3AA5e1... selector 0xe2076320: execute @ 0xEb3AA5
+  call to 0x9C5Ad5e5... selector 0xaacd552c: transferV2 @ 0x937471
+[3/5] block 28083617 forward 0x9d18afd5bd...
+  forwarderCall selector 0xe9a7d5e3: executeWithTokenFee @ 0xEb3AA5
+[4/5] block 28134768 forward 0xc3c6336636...
+  forwarderCall selector 0xe2076320: execute @ 0xEb3AA5
+[5/5] block 28135250 forward 0x35979c3dbf...
+  forwarderCall selector 0xe2076320: execute @ 0xEb3AA5
+done
